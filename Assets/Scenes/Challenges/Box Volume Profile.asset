@@ -71,6 +71,7 @@ MonoBehaviour:
   - {fileID: 849747655939490124}
   - {fileID: -5713198873725497534}
   - {fileID: 3255618788308653944}
+  - {fileID: 686115908276141963}
 --- !u!114 &286279800446639444
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -99,6 +100,56 @@ MonoBehaviour:
   saturation:
     m_OverrideState: 1
     m_Value: 26.1
+--- !u!114 &686115908276141963
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b2db86121404754db890f4c8dfe81b2, type: 3}
+  m_Name: Bloom
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.Bloom
+  active: 1
+  skipIterations:
+    m_OverrideState: 0
+    m_Value: 1
+  threshold:
+    m_OverrideState: 1
+    m_Value: 0.79
+  intensity:
+    m_OverrideState: 1
+    m_Value: 2.15
+  scatter:
+    m_OverrideState: 0
+    m_Value: 0.7
+  clamp:
+    m_OverrideState: 0
+    m_Value: 65472
+  tint:
+    m_OverrideState: 1
+    m_Value: {r: 0.9968005, g: 1, b: 0.88993704, a: 1}
+  highQualityFiltering:
+    m_OverrideState: 0
+    m_Value: 0
+  filter:
+    m_OverrideState: 0
+    m_Value: 0
+  downscale:
+    m_OverrideState: 0
+    m_Value: 0
+  maxIterations:
+    m_OverrideState: 0
+    m_Value: 6
+  dirtTexture:
+    m_OverrideState: 0
+    m_Value: {fileID: 0}
+    dimension: 1
+  dirtIntensity:
+    m_OverrideState: 0
+    m_Value: 0
 --- !u!114 &849747655939490124
 MonoBehaviour:
   m_ObjectHideFlags: 3
